@@ -1,8 +1,11 @@
-from flask import Flask, render_template
+from flask import Flask, render_template, request, session, redirect, url_for
 from routes.saldo import saldo_bp
+from routes.spaardoel import spaardoel_bp
 
 app = Flask(__name__)
+app.secret_key = "kies-hier-iets-geheims"
 app.register_blueprint(saldo_bp)
+app.register_blueprint(spaardoel_bp)
 
 @app.route("/")
 def home():
