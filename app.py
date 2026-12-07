@@ -4,8 +4,6 @@ from routes.saldo import saldo_bp
 app = Flask(__name__)
 app.register_blueprint(saldo_bp)
 
-<<<<<<< HEAD
-=======
 @app.route("/")
 def home():
     return render_template("index.html")
@@ -50,6 +48,5 @@ def logout():
 
 
 
->>>>>>> d3e6f5ea711ac58bcb0e8c62066e8d8353c442a9
 if __name__ == "__main__":
     app.run(debug=True)
